@@ -47,8 +47,8 @@ The whole pipeline is wrapped in a `CameraPoseEstimation` class:
 # Steps to proceed
 
 1. We need to establish the mapping automatically. This will remove the need for the [DataAnnotationTools](https://github.com/Brucknem/DataAnnotationTools) and the by hand marking of the pixels. It can be implemented by using the initial calibration as a starting point and search around the projected locations of the landmarks for their respective mapping.
-  1. This includes implementing an algorithm to classify the pixels as (not a ) landmark.
-  2. We need to extend the functionality to apply the search in a defined radius/box around the projected positions
-  3. The found pixels should then be written to the `pixels.yaml` with their respective id from the HD map
+    1. This includes implementing an algorithm to classify the pixels as (not a ) landmark.
+    2. We need to extend the functionality to apply the search in a defined radius/box around the projected positions
+    3. The found pixels should then be written to the `pixels.yaml` with their respective id from the HD map
 2. The whole procedure should be wrapped in a ROS service that receives the `pixels.yaml` & `objects.yaml` & camera intrinsics and returns the optimal extrinsic camera parameters.
 3. We need to create an initial mapping in `pixels.yaml` for each camera. This will result in `pixels_s40_n_cam_far.yaml` etc. for the other cameras. This is needed for an initial calibration.
