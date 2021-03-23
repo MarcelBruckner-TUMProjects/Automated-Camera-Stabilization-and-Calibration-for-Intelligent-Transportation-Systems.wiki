@@ -19,3 +19,10 @@ The main functionality for the Dynamic Stabilization is in [implementation/lib/]
 
 The whole pipeline is wrapped in a `DynamicStabilization` class: 
 - [DynamicStabilization.hpp](../blob/main/implementation/lib/DynamicStabilization.hpp) & [DynamicStabilization.cpp](../blob/main/implementation/lib/DynamicStabilization.cpp)
+
+***
+
+# Steps to proceed
+
+1. The `DynamicStabilization::stabilize(frame)` function expects as an input the current video frame. The `DynamicStabilization` class should be wrapped into a ROS node so that the real camera stream can be input.
+2. The `DynamicStabilization::stabilize(frame)` currently uses the first frame it receives as the reference frame. This should be changed to a dynamic update scheme or something appropriate to react to changing lighting or weather conditions.  
