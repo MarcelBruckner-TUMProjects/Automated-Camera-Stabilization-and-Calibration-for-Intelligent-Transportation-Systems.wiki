@@ -1,1 +1,1 @@
-[Runnable example for the Dynamic Stabilization](../implementation/examples/VisualizeDynamicStabilization.cpp)
+[Runnable example for the Dynamic Stabilization](../blob/main/implementation/examples/VisualizeDynamicStabilization.cpp)
