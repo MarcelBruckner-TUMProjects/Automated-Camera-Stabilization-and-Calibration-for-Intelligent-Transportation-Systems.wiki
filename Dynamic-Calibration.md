@@ -1,6 +1,12 @@
 # Runnable example
 [Runnable example for the Dynamic Stabilization](../blob/main/implementation/examples/VisualizeDynamicStabilization.cpp)
 
+1. Install OpenCV according to the [README](../blob/main/README.md)
+2. `cd implementation`
+3. `mkdir build && cd build`
+4. `cmake ..`
+5. `cmake --build . -8`
+
 # Main library
 
 The main functionality for the Dynamic Stabilization is in [implementation/lib/](../blob/main/implementation/lib) in the files:
