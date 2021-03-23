@@ -7,6 +7,7 @@ The main functionality for the Dynamic Stabilization is in [implementation/lib/]
 - [FeatureDetection.hpp](../blob/main/implementation/lib/FeatureDetection.hpp) & [FeatureDetection.cpp](../blob/main/implementation/lib/FeatureDetection.cpp)
 - [FeatureMatching.hpp](../blob/main/implementation/lib/FeatureMatching.hpp) & [FeatureMatching.cpp](../blob/main/implementation/lib/FeatureMatching.cpp)
 - [FrameWarping.hpp](../blob/main/implementation/lib/FrameWarping.hpp) & [FrameWarping.cpp](../blob/main/implementation/lib/FrameWarping.cpp)
+- [BackgroundSegmentation.hpp](../blob/main/implementation/lib/BackgroundSegmentation.hpp) & [BackgroundSegmentation.cpp](../blob/main/implementation/lib/BackgroundSegmentation.cpp)
 
 # Dynamic Stabilization wrapper
 
