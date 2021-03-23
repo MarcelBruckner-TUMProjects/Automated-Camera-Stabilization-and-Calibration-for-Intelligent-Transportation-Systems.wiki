@@ -1,9 +1,14 @@
+# Runnable example
 [Runnable example for the Dynamic Stabilization](../blob/main/implementation/examples/VisualizeDynamicStabilization.cpp)
 
-The main functionality for the Dynamic Stabilization is in [implementation/lib/](../blob/main/implementation/lib) in files:
+# Main library
+
+The main functionality for the Dynamic Stabilization is in [implementation/lib/](../blob/main/implementation/lib) in the files:
 - [FeatureDetection.hpp](../blob/main/implementation/lib/FeatureDetection.hpp) & [FeatureDetection.cpp](../blob/main/implementation/lib/FeatureDetection.cpp)
 - [FeatureMatching.hpp](../blob/main/implementation/lib/FeatureMatching.hpp) & [FeatureMatching.cpp](../blob/main/implementation/lib/FeatureMatching.cpp)
 - [FrameWarping.hpp](../blob/main/implementation/lib/FrameWarping.hpp) & [FrameWarping.cpp](../blob/main/implementation/lib/FrameWarping.cpp)
+
+# Dynamic Stabilization wrapper
 
 The whole pipeline is wrapped in a `DynamicStabilization` class: 
 - [DynamicStabilization.hpp](../blob/main/implementation/lib/DynamicStabilization.hpp) & [DynamicStabilization.cpp](../blob/main/implementation/lib/DynamicStabilization.cpp)
