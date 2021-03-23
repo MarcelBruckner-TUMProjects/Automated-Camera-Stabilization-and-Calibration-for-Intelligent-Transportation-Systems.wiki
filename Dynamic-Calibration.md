@@ -6,6 +6,7 @@
 3. `mkdir build && cd build`
 4. `cmake ..`
 5. `cmake --build . -j8`
+6. `./examples/VisualizeDynamicStabilization <MP4_VIDEO_FILE_WITH_RECORDINGS_FROM_THE_TESTSITE>`
 
 # Main library
 
