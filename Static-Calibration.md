@@ -1,0 +1,1 @@
+[Runnable example for the Static Calibration](../blob/main/implementation/examples/VisualizeStaticCalibration.cpp)
