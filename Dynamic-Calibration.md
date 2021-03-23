@@ -5,7 +5,7 @@
 2. `cd implementation`
 3. `mkdir build && cd build`
 4. `cmake ..`
-5. `cmake --build . -8`
+5. `cmake --build . -j8`
 
 # Main library
 
