@@ -24,6 +24,6 @@ The whole pipeline is wrapped in a `DynamicStabilization` class:
 ***
 
 # Steps to proceed
-
-1. The `DynamicStabilization::stabilize(frame)` function expects as an input the current video frame. The `DynamicStabilization` class should be wrapped into a ROS node so that the real camera stream can be input.
-2. The `DynamicStabilization::stabilize(frame)` currently uses the first frame it receives as the reference frame. This should be changed to a dynamic update scheme or something appropriate to react to changing lighting or weather conditions.  
+1. Split the `DynamicStabilization::stabilize(frame)` into a `DynamicStabilization::findHomography(frame)` and `DynamicStabilization::stabilize(frame)` function to separate the concerns. Then we can extract the homography without having to warp the frame. This is handy for the stabilization after object detection. 
+2. The `DynamicStabilization::stabilize(frame)` function expects as an input the current video frame. The `DynamicStabilization` class should be wrapped into a ROS node so that the real camera stream can be input.
+3. The `DynamicStabilization::stabilize(frame)` currently uses the first frame it receives as the reference frame. This should be changed to a dynamic update scheme or something appropriate to react to changing lighting or weather conditions.  
